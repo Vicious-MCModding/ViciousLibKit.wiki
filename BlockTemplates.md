@@ -18,5 +18,6 @@ But what does .x() and .z() really do?
 The first s is at index 0, the second index 1, the third index 2.
 .z() increments the z index and resets the x index to 0. This means that in ```.x(s,BlockInstance.AIR,s)``` BlockInstance.AIR is at x index 1.
 
-That's pretty simple to understand but things get a lot more difficult to wrap your head around with larger and more complex structures such as this one
+That's pretty simple to understand but things get a lot more difficult to wrap your head around with larger and more complex structures such as this one.
+
 ![](https://i.imgur.com/GwKiOYo.png)
