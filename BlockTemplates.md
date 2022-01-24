@@ -37,4 +37,8 @@ For now I'll go over methods this system includes.
 
 .get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds.
 
-.
+.rotate(BlockFace) copies and rotates the template to face the correct direction ASSUMING THE TEMPLATE IS CURRENTLY FACING NORTH!!!
+
+.rotate90Clockwise() copies and rotates the template 90 degrees clockwise.
+
+.rotate90CounterClockwise() copies and rotates the template 90 degrees counter clockwise.
