@@ -26,9 +26,15 @@ It also contains stairs, slabs, pillars, and end rods. All of these have special
 
 For now I'll go over methods this system includes.
 .y() Increments the y index and resets x and z, Structures are created bottom up so y = 0 is the bottom layer and y = 0+1+... is the top.
+
 .x(Integer,BlockInstance) Adds Integer number of BlockInstance to the current z row.
+
 .air(Integer) Adds Integer number of BlockInstance.air to the current z row.
+
 .any(Integer) Adds Integer number of null to the current z row. In Multiblock structures, null instances count as wildcard blocks and can be any block.
- *.copyY(Integer) copies the entire XZ plane to the next plane.
- *.get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds.
- *.
+
+.copyY(Integer) copies the entire XZ plane to the next plane.
+
+.get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds.
+
+.
