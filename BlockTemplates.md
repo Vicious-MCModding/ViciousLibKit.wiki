@@ -21,3 +21,14 @@ The first s is at index 0, the second index 1, the third index 2.
 That's pretty simple to understand but things get a lot more difficult to wrap your head around with larger and more complex structures such as this one.
 
 ![](https://i.imgur.com/GwKiOYo.png)
+The code representing this structure is about 100 lines long. Unfortunately we don't yet have a way to create BlockTemplates using in world selections (yet).
+It also contains stairs, slabs, pillars, and end rods. All of these have special block data that needs to be accounted for. See this page for info on how to create BlockInstances representing more complex blocks.
+
+For now I'll go over methods this system includes.
+.y() Increments the y index and resets x and z, Structures are created bottom up so y = 0 is the bottom layer and y = 0+1+... is the top.
+.x(Integer,BlockInstance) Adds Integer number of BlockInstance to the current z row.
+.air(Integer) Adds Integer number of BlockInstance.air to the current z row.
+.any(Integer) Adds Integer number of null to the current z row. In Multiblock structures, null instances count as wildcard blocks and can be any block.
+.copyY(Integer) copies the entire XZ plane to the next plane.
+.get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds.
+.
