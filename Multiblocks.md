@@ -12,7 +12,7 @@ Multiblocks are persistent (meaning they will continue to exist even after serve
 class ExampleMultiBlock extends MultiBlockInstance{
 
 }
-``` 
+``` java
 ### Create a BlockTemplate
 ```
 BlockTemplate exampleTemplate = BlockTemplate.start().x(Bl...
