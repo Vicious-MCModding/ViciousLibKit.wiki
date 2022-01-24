@@ -19,14 +19,17 @@ System.out.println(bi.matches(An actual pillar block)) <- prints false always be
 
 Now that that's out of the way, here's a detailed list of all block properties BlockInstance supports.
 
-###Directionals
+### Directionals
 .facing(BlockFace)
 
-###Bisected
+### Bisected
 .vOrientation(Axis)
 
-###Waterlogged
+### Waterlogged
 .waterLogged(boolean)
 
-###Slab
+### Slab
 .slabType(Slab.Type)
+
+### Orientable
+.orientation(Axis)
