@@ -49,5 +49,6 @@ For now I'll go over methods this system includes.
 
 .rotate90CounterClockwise() copies and rotates the template 90 degrees counter clockwise.
 
-.finish(x,y,z) Sets the position of the template's "start position". The value of this should be the coordinates of the block you want the template to be created relative to. Providing values of 6,1,6 will select the block instance at (6,1,6). In multiblocks, when MultiBlockHandler#create is called, the block template will be orientated on (6,1,6) relative to the block in the actual game. Providing this value is necessary for the multiblock system to properly validate a multiblock's existence using math. So if you have come here from the multiblocks section, If you have a multiblock such as: X X X X X And you want your template orientated around P  
-                                                       X X X P X call finish(3,0,1)
+.finish(x,y,z) Sets the position of the template's "start position". The value of this should be the coordinates of the block you want the template to be created relative to. Providing values of 6,1,6 will select the block instance at (6,1,6). In multiblocks, when MultiBlockHandler#create is called, the block template will be orientated on (6,1,6) relative to the block in the actual game. Providing this value is necessary for the multiblock system to properly validate a multiblock's existence using math. So if you have come here from the multiblocks section, If you have a multiblock such as: 
+X X X X X And you want your template orientated around P  
+X X X P X call finish(3,0,1)
