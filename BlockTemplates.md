@@ -53,3 +53,6 @@ For now I'll go over methods this system includes.
 
 X X X X X And you want your template orientated around P  
 X X X P X call finish(3,0,1)
+
+### Debugging templates
+The best way is to call template.toString() This will print all layers bottom up. The DEFAULT (Default is the start pos you gave initially) startpos will be indicated with a "}" next to it, this will only work properly in the original template. All block instances will be indicated by their material type's first character.
