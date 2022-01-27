@@ -66,3 +66,4 @@ X X X P X call finish(3,0,1)
 
 ### Debugging templates
 The best way is to call template.toString() This will print all layers bottom up. The startpos will be indicated with a "}" All block instances will be indicated by their material type's first character.
+template.allOrientations is also a good option as it will print every orientation of your structure.
