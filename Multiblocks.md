@@ -2,7 +2,7 @@ Multiblocks use the JSONTrackable feature of ViciousLib to store themselves and 
 
 Multiblocks are persistent (meaning they will continue to exist even after server restarts) and have the following properties:
 - A bounding box which will be checked every time a block update occurs within a chunk it is a part of (Pretty much instantaneous calculation, low server CPU strain)
-- A file which contains saved data, You can even save extra data to this file if need be! Example to come!
+- A file which contains saved data, You can even save extra data to this file if need be!
 - A UUID to differentiate it from other blocks.
 - A Class type representing what type of multiblock it is.
 - A BlockTemplate which is used to validate if the structure is correct.
