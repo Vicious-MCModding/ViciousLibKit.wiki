@@ -25,3 +25,17 @@ Multiblocks will always be saved to the chunk when created and will only be load
 1. Placing a block in a structure that requires open space.
 2. Destroying a block in the structure.
 3. Deleting the Multiblock save file.
+
+### Adding persistent data
+You can add persistent data to a multiblock by calling add(TrackableValue) in your multiblock class
+```java
+class ExampleMultiBlock extends MultiBlockInstance{
+  public TrackableObject<String> name = add(new TrackableObject<>("name",()->"jerry",this));
+}
+```
+These need to be added either via the constructor or during the initialization of the object such as above.
+Now, when your multiblock's name is changed it will be updated in the save file. When your multiblock is loaded from save data, it will have the name you gave it.
+
+This is good and all but there are limits to this system. Not every Object type is supported yet. You can see valid objects by viewing jsonParsers in TrackableObject.class.
+
+If you want to store an Enum value, use TrackableEnum instead.
