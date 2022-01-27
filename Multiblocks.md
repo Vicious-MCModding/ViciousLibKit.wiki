@@ -18,7 +18,7 @@ class ExampleMultiBlock extends MultiBlockInstance{
 BlockTemplate exampleTemplate = BlockTemplate.start().x(Bl...
 ```
 Whoa hold up what's a BlockTemplate? Glad you asked!
-A block template is simply what you expect your multiblock structure to look like. See this [page](https://github.com/Vicious-MCModding/ViciousLibKit/wiki/BlockTemplates)for how to create one.
+A block template is simply what you expect your multiblock structure to look like. See this [page](https://github.com/Vicious-MCModding/ViciousLibKit/wiki/BlockTemplates) for how to create one.
 
 ## Persistence Mechanics
 Multiblocks will always be saved to the chunk when created and will only be loaded when the chunk loads. Multiblocks can only be destroyed in a few ways...
