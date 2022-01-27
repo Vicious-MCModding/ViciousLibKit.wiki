@@ -31,6 +31,7 @@ The code representing this structure is about 100 lines long. Unfortunately we d
 It also contains stairs, slabs, pillars, and end rods. All of these have special block data that needs to be accounted for. See this [page](https://github.com/Vicious-MCModding/ViciousLibKit/wiki/BlockInstances) for info on how to create BlockInstances representing more complex blocks.
 
 For now I'll go over methods this system includes.
+
 .y() Increments the y index and resets x and z, Structures are created bottom up so y = 0 is the bottom layer and y = 0+1+... is the top.
 
 .x(Integer,BlockInstance) Adds Integer number of BlockInstance to the current z row.
@@ -48,6 +49,15 @@ For now I'll go over methods this system includes.
 .rotate90Clockwise() copies and rotates the template 90 degrees clockwise.
 
 .rotate90CounterClockwise() copies and rotates the template 90 degrees counter clockwise.
+
+.rotate180() copies and rotates the template 180 degrees.
+
+.flipX() copies and flips the blocks on the x axis.
+
+.toString() returns a string of the current orientation
+
+.allOrientations() returns a string of all 8 possible orientations: NORTH,NORTH-FLIPPED,SOUTH...
+
 
 .finish(x,y,z) Sets the position of the template's "start position". The value of this should be the coordinates of the block you want the template to be created relative to. Providing values of 6,1,6 will select the block instance at (6,1,6). In multiblocks, when MultiBlockHandler#create is called, the block template will be orientated on (6,1,6) relative to the block in the actual game. Providing this value is necessary for the multiblock system to properly validate a multiblock's existence using math. So if you have come here from the multiblocks section, If you have a multiblock such as: 
 
