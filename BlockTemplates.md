@@ -42,7 +42,7 @@ For now I'll go over methods this system includes.
 
 .copyY(Integer) copies the entire XZ plane to the next plane.
 
-.get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds.
+.get(x,y,z) Gets the block at the provided coordinate. Returns null if the index is out of bounds. This coordinate must be normalized to the North-West-Bottom corner of the template.
 
 .rotate(BlockFace) copies and rotates the template to face the correct direction ASSUMING THE TEMPLATE IS CURRENTLY FACING NORTH!!!
 
