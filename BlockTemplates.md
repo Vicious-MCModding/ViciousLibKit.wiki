@@ -30,7 +30,7 @@ That's pretty simple to understand but things get a lot more difficult to wrap y
 The code representing this structure is about 100 lines long. Unfortunately we don't yet have a way to create BlockTemplates using in world selections (yet).
 It also contains stairs, slabs, pillars, and end rods. All of these have special block data that needs to be accounted for. See this [page](https://github.com/Vicious-MCModding/ViciousLibKit/wiki/BlockInstances) for info on how to create BlockInstances representing more complex blocks.
 
-For now I'll go over methods this system includes.
+## Methods
 
 .y() Increments the y index and resets x and z, Structures are created bottom up so y = 0 is the bottom layer and y = 0+1+... is the top.
 
