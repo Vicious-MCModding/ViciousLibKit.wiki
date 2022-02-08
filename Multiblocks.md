@@ -46,4 +46,4 @@ If you want to store an Enum value, use TrackableEnum instead.
 By default, registering your multiblock does not make VLK instantiate it automatically. To make VLK search for your multiblock, you need to call MultiBlockHandler.registerClickListener(Material,MultiBlockInstanceClass).
 Doing this will make VLK check for your structure when a block is "place clicked" with a stick and will inform players if there is something wrong with the structure.
 
-You can also create your own system for this. You can call MultiBlockHandler#create to instantiate a multiblock instance at a location.
+You can also create your own system for this. You can call PluginWorldData#createMultiBlock to instantiate a multiblock instance at a location.
