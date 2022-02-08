@@ -21,6 +21,12 @@ BlockTemplate exampleTemplate = BlockTemplate.start().x(Bl...
 Whoa hold up what's a BlockTemplate? Glad you asked!
 A block template is simply what you expect your multiblock structure to look like. See this [page](https://github.com/Vicious-MCModding/ViciousLibKit/wiki/BlockTemplates) for how to create one.
 
+## Registration
+Call MultiBlockService.registerMultiblock(yourMultiBlockInstanceClass,multiblockID,constructorFunction,reconstructorfunction);
+What all of this is for:
+* The ID is a string that should be unique. For good practice, include your plugin's name in the multiblock id to ensure it is unique.
+* The constructor and reconstructor functions are created by calling YourMultiBlockInstanceClass::new. You'll need to override BOTH constructors. The constructor creates the multiblock, the reconstructor instantiates the multiblock when it is loaded from chunk data.
+
 ## Persistence Mechanics
 Multiblocks will always be saved to the chunk when created and will only be loaded when the chunk loads. Multiblocks can only be destroyed in a few ways...
 1. Placing a block in a structure that requires open space.
