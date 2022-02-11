@@ -1,4 +1,3 @@
-# Warning! This will be changed drastically in this next plugin update!
 Multiblocks use the JSONTrackable feature of ViciousLib to store themselves and are designed to be as optimal as possible.
 
 Multiblocks are persistent (meaning they will continue to exist even after server restarts) and have the following properties:
