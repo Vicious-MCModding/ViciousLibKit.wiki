@@ -33,3 +33,9 @@ Now that that's out of the way, here's a detailed list of all block properties B
 
 ### Orientable
 .orientation(Axis)
+
+# Other Provided Classes
+## MultipleBlockInstances
+Use to allow a list of block instances to be matched
+## Creating your own
+Create a child class off of Block Instance and override whatever methods necessary.
