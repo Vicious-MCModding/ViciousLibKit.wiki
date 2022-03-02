@@ -38,7 +38,8 @@ See data.provided.multiblock.MultiBlockChunkDataHandler for a good example.
 Called when a block changes in the chunk
 * handleBlockChange(BlockInstance bi, Block b)
 Called when a block is broken in the chunk. The BlockInstance object contains an AIR instance representing the final result of the block change operation.
-
+## Do I actually need to save anything?
+No. In fact VLK has a ChunkDataHandler that does not save data. The InventoryWrapperChunkDataHandler is a good example of this.
 ## Good practices
 Use a DataID that is plugin specific such as "mypluginmydataid". Conflicting data ids will cause problems.
 VLK already uses the following IDs: "multiblock", "netnode". Shut up I don't have to follow my own rules what are you talking about.
