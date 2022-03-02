@@ -35,7 +35,11 @@ Now that that's out of the way, here's a detailed list of all block properties B
 .orientation(Axis)
 
 # Other Provided Classes
-## MultipleBlockInstances
+## BlockInstanceMultiple
 Use to allow a list of block instances to be matched
+## BlockInstanceSolid
+Matches any block that is solid (not liquid or air).
+## BlockInstanceMaterialOnly
+Matches any block matching the provided material.
 ## Creating your own
 Create a child class off of Block Instance and override whatever methods necessary.
