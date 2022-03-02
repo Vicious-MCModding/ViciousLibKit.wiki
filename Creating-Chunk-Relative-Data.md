@@ -7,10 +7,11 @@ PluginWorldData, PluginChunkData and IChunkDataHandler
 This class handles world data saving for a specific world, it contains a map of PluginChunkData that can be used to access data chunks. When a chunk loads, the chunk data for said chunk will be created and added to the world data, if there is data to load it will also be loaded. On unload, the PluginChunkData will save and be removed from the PluginWorldData object.
 
 ## Methods:
-### static PluginWorldData getWorldData(World OR WorldUUID) 
+### static 
+* PluginWorldData getWorldData(World OR WorldUUID) 
 Returns the plugin world data for a bukkit world.
-### static PluginChunkData getChunkData(World, Location OR ChunkPos)
+* PluginChunkData getChunkData(World, Location OR ChunkPos)
 Returns the plugin chunk data for a bukkit world at the chunkpos/location.
-### static getChunkDataHandler(World, Chunkpos, Class<T extends IChunkDataHandler>)
+* getChunkDataHandler(World, Chunkpos, Class<T extends IChunkDataHandler>)
 Returns the IChunkDataHandler for the provided class
 ### getChunkData(ChunkPos p)
